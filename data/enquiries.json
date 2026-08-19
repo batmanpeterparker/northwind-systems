@@ -1,0 +1,80 @@
+[
+  {
+    "id": "NW-40021",
+    "client": "Meridian Freight",
+    "contact": "Jane Cooper",
+    "email": "jane@meridian.in",
+    "service": "Legacy migration",
+    "budget": "Over ₹40 lakh",
+    "teamSize": 24,
+    "brief": "2011 monolith handling 40,000 consignments a day.",
+    "stage": "Proposal",
+    "owner": "Ravi",
+    "received": "2026-08-04T10:22:00.000Z"
+  },
+  {
+    "id": "NW-40022",
+    "client": "Kaveri Health",
+    "contact": "Dr S. Menon",
+    "email": "smenon@kaveri.in",
+    "service": "Integration work",
+    "budget": "₹15–40 lakh",
+    "teamSize": 8,
+    "brief": "34 clinics each running their own booking spreadsheet.",
+    "stage": "Qualified",
+    "owner": "Priya",
+    "received": "2026-08-07T09:10:00.000Z"
+  },
+  {
+    "id": "NW-40023",
+    "client": "Orbit Retail",
+    "contact": "A. Bhat",
+    "email": "abhat@orbit.co",
+    "service": "Technical audit",
+    "budget": "₹5–15 lakh",
+    "teamSize": 15,
+    "brief": "Warehouse and storefront disagree on stock twice a day.",
+    "stage": "Won",
+    "owner": "Ravi",
+    "received": "2026-07-28T14:40:00.000Z"
+  },
+  {
+    "id": "NW-40024",
+    "client": "Delta Finance",
+    "contact": "R. Sharma",
+    "email": "rsharma@deltafin.in",
+    "service": "Team embedding",
+    "budget": "Over ₹40 lakh",
+    "teamSize": 40,
+    "brief": "Scaling faster than we can hire senior engineers.",
+    "stage": "New",
+    "owner": "Unassigned",
+    "received": "2026-08-12T16:05:00.000Z"
+  },
+  {
+    "id": "NW-40025",
+    "client": "Sungrove Agri",
+    "contact": "M. Pillai",
+    "email": "mp@sungrove.in",
+    "service": "Not sure yet",
+    "budget": "Need guidance",
+    "teamSize": 3,
+    "brief": "Not sure what we need, but the current system is painful.",
+    "stage": "Lost",
+    "owner": "Tom",
+    "received": "2026-07-19T11:30:00.000Z"
+  },
+  {
+    "id": "NW-40026",
+    "client": "Harbour Logistics",
+    "contact": "K. Das",
+    "email": "kdas@harbour.in",
+    "service": "Integration work",
+    "budget": "₹15–40 lakh",
+    "teamSize": 11,
+    "brief": "Need our ERP talking to three logistics providers.",
+    "stage": "Qualified",
+    "owner": "Priya",
+    "received": "2026-08-01T08:15:00.000Z"
+  }
+]
